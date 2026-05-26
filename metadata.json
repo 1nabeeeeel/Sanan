@@ -1,0 +1,6 @@
+{
+  "name": "ZKR Global Advertising",
+  "description": "Corporate Gifts, Printing, Event Branding, Signage & Promotional Solutions based in Dubai, UAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
