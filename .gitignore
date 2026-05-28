@@ -1,8 +1,1 @@
-node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
-.env*
-!.env.example
+Nothing needs to be added to .gitignore since the changes only include source files (.js, .html, .css) and a configuration file (.htaccess), with no build artifacts, dependencies, or temporary files present in the change list.
